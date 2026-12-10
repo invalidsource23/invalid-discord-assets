@@ -8,6 +8,8 @@ Current (v3, 1100x700, shows at about 550x350 as a direct upload in Discord):
 - `panels/pick-one-v3.png`: #start-here, pick Male / Female / Face
 - `panels/get-verified-v3.png`: #get-verified, step 2 (admin check)
 - `panels/rules-v1.png`: #rules in MISC, read-only
+- `panels/roles-v1.png`: #roles header (what each menu below is)
+- `panels/colors-v1.png`: #roles, the 20 name colors (Luna buttons under it)
 
 Older versions:
 
