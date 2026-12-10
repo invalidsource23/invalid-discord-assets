@@ -10,6 +10,7 @@ Current (v3, 1100x700, shows at about 550x350 as a direct upload in Discord):
 - `panels/rules-v1.png`: #rules in MISC, read-only
 - `panels/roles-v1.png`: #roles header (what each menu below is)
 - `panels/colors-v1.png`: #roles, the 20 name colors (Luna buttons under it)
+- `panels/age-v1.png`, `dms-v1.png`, `herefor-v1.png`, `platforms-v1.png`, `games-v1.png`, `notifications-v1.png`, `streamers-v1.png`: #roles, one picture per section, each with its Luna buttons under it
 
 Older versions:
 
