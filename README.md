@@ -1,13 +1,16 @@
 # INVALID DISCORD assets
 
-Images for the INVALID DISCORD server's permanent panels, posted by Luna.
+Images for the INVALID DISCORD server's permanent panels. They are uploaded by a server admin, with Luna's button message posted right under each one.
 
-Current (v2, 1200x900, fills Discord's 400x300 embed image box):
+Current (v3, 1100x700, shows at about 550x350 as a direct upload in Discord):
 
-- `panels/start-here-v2.png`: #start-here, step 1 (Verify)
-- `panels/pick-one-v2.png`: #start-here, pick Male / Female / Face
-- `panels/get-verified-v2.png`: #get-verified, step 2 (admin check)
+- `panels/start-here-v3.png`: #start-here, step 1 (Verify)
+- `panels/pick-one-v3.png`: #start-here, pick Male / Female / Face
+- `panels/get-verified-v3.png`: #get-verified, step 2 (admin check)
 
-The `-v1` files are the first, wider versions.
+Older versions:
 
-New versions get a new file name (`-v2`, `-v3`) so Discord doesn't keep showing a cached copy.
+- `-v2` (1200x900): sized for Luna's embed image box, which Discord caps at 400x300.
+- `-v1`: the first versions.
+
+New versions get a new file name (`-v4`, `-v5`) so Discord doesn't keep showing a cached copy.
