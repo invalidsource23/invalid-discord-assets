@@ -2,17 +2,18 @@
 
 Images for the INVALID DISCORD server's permanent panels. They are uploaded by a server admin, with Luna's button message posted right under each one.
 
-Current (v3, 1100x700, shows at about 550x350 as a direct upload in Discord):
+Current: animated GIFs (6-second loops, 12 fps). Text glitches in short bursts; the INVALID logo only spins.
 
-- `panels/start-here-v3.png`: #start-here, step 1 (Verify)
-- `panels/pick-one-v3.png`: #start-here, pick Male / Female / Face
-- `panels/get-verified-v3.png`: #get-verified, step 2 (admin check)
-- `panels/rules-v2.png`: #rules in MISC, read-only (v2 says under-18s get banned)
-- `panels/roles-v1.png`: #roles header (what each menu below is)
-- `panels/colors-v1.png`: #roles, the 20 name colors (Luna buttons under it)
-- `panels/age-v1.png`, `dms-v1.png`, `herefor-v1.png`, `platforms-v1.png`, `games-v1.png`, `notifications-v1.png`, `streamers-v1.png`: #roles, one picture per section, each with its Luna buttons under it
+- `panels/start-here-v4.gif`: #start-here, step 1 (Verify)
+- `panels/pick-one-v4.gif`: #start-here, pick Male / Female / Face
+- `panels/get-verified-v4.gif`: #get-verified, step 2 (admin check)
+- `panels/rules-v3.gif`: #rules in MISC, read-only
+- `panels/roles-banner-v1.gif`: #roles banner at the top (1100x380)
+- `panels/colors-v2.gif`, `age-v2.gif`, `dms-v2.gif`, `herefor-v2.gif`, `platforms-v2.gif`, `games-v2.gif`, `notifications-v2.gif`, `streamers-v2.gif`: #roles sections, each with Luna's buttons under it
 
 Older versions:
+
+- Still PNGs: `start-here-v3`, `pick-one-v3`, `get-verified-v3`, `rules-v2`, `roles-v1`, `colors-v1` and the v1 section pictures.
 
 - `-v2` (1200x900): sized for Luna's embed image box, which Discord caps at 400x300.
 - `-v1`: the first versions.
